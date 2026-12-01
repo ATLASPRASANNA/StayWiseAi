@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StayWise AI | Hotel Reservations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a class="logo" href="#">StayWise<span>AI</span></a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#hotels">Explore Hotels</a>
+        <a href="#bookings">My Bookings</a>
+    </nav>
+    <a href="#hotels" class="nav-btn">Find a Stay</a>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">SMARTER TRAVEL STARTS HERE</p>
+        <h1>Find your next<br> <span>perfect stay.</span></h1>
+        <p class="hero-text">
+            Discover comfortable hotels, compare prices and
+            reserve your stay with the help of AI.
+        </p>
+        <a href="#hotels" class="primary-btn">Explore Hotels →</a>
+    </div>
+    <div class="hero-card">
+        <div class="hero-icon">✦</div>
+        <p>YOUR TRAVEL, SIMPLIFIED</p>
+        <h2>Stay better.<br>Travel smarter.</h2>
+        <span>AI-powered hotel discovery</span>
+    </div>
+</section>
+
+<section class="search-section">
+    <div class="search-box">
+        <div>
+            <label>DESTINATION</label>
+            <input id="location" type="text" placeholder="Where do you want to go?">
+        </div>
+        <div>
+            <label>CHECK-IN</label>
+            <input id="checkIn" type="date">
+        </div>
+        <div>
+            <label>CHECK-OUT</label>
+            <input id="checkOut" type="date">
+        </div>
+        <div>
+            <label>GUESTS</label>
+            <input id="guests" type="number" min="1" value="2">
+        </div>
+        <button id="searchBtn" class="primary-btn">Search</button>
+    </div>
+</section>
+
+<section class="hotels-section" id="hotels">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">EXPLORE YOUR OPTIONS</p>
+            <h2>Featured stays</h2>
+        </div>
+        <p>Find a place that feels like home.</p>
+    </div>
+
+    <div id="hotelList" class="hotel-grid">
+        <p>Loading hotels...</p>
+    </div>
+</section>
+
+<section class="assistant-section">
+    <div>
+        <p class="eyebrow">YOUR SMART TRAVEL COMPANION</p>
+        <h2>Need help choosing a hotel?</h2>
+        <p>Our AI assistant will help you find a stay that matches your needs.</p>
+    </div>
+    <button id="assistantBtn" class="secondary-btn">Meet your AI assistant ✦</button>
+</section>
+
+<section class="bookings-section" id="bookings">
+    <p class="eyebrow">YOUR TRAVEL DETAILS</p>
+    <h2>My Reservations</h2>
+    <div id="bookingList">
+        <p>No reservations yet. Book your first stay!</p>
+    </div>
+</section>
+
+<div class="modal" id="bookingModal">
+    <div class="modal-content">
+        <button class="close-btn" id="closeModal">×</button>
+        <p class="eyebrow">COMPLETE YOUR RESERVATION</p>
+        <h2>Book your stay</h2>
+        <p id="selectedHotel"></p>
+
+        <form id="bookingForm">
+            <label>Your name</label>
+            <input id="guestName" type="text" placeholder="Enter your name" required>
+
+            <label>Check-in date</label>
+            <input id="bookingCheckIn" type="date" required>
+
+            <label>Check-out date</label>
+            <input id="bookingCheckOut" type="date" required>
+
+            <label>Number of guests</label>
+            <input id="bookingGuests" type="number" min="1" value="2" required>
+
+            <button type="submit" class="primary-btn full-btn">Confirm Reservation</button>
+        </form>
+        <p id="bookingMessage"></p>
+    </div>
+</div>
+
+<footer>
+    <a class="logo" href="#">StayWise<span>AI</span></a>
+    <p>Smart hotel reservations made simple.</p>
+    <small>© 2026 StayWise AI. Mini Project.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
